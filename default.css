@@ -19,5 +19,6 @@ table {
     height:5%;
 }
 .content {
-    margin:20px;
+    padding:20px;
+    text-indent:2em;
 }
