@@ -13,3 +13,8 @@ table {
     text-decoration:none!important;
     color:white
 }
+#bar {
+    border:none;
+    width:100%;
+    height:5%;
+}
