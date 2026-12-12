@@ -20,12 +20,6 @@ table {
     border:none;
     width:100%;
     height:6vh;
-    position: fixed;
-    top: 0;
-    left: 0;
-    background-color: #000; /* Prevents page text from showing through */
-    z-index: 1000; /* Keeps the navbar above other elements */
-}
 .content {
     padding-left:10%;
     padding-right:10%;
